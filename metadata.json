@@ -1,0 +1,5 @@
+{
+  "name": "Ever After AI Wedding Planner",
+  "description": "An elegant wedding planner website that showcases event details and uses AI to find your photos from the big day. Guests can upload their own photos and a selfie to get a personalized gallery of every moment they were a part of.",
+  "requestFramePermissions": []
+}
